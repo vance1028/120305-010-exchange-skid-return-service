@@ -1,0 +1,123 @@
+{
+  "kits": [
+    {
+      "id": "P7",
+      "slots": [
+        "cap",
+        "pad"
+      ]
+    },
+    {
+      "id": "P8",
+      "slots": [
+        "cap"
+      ]
+    }
+  ],
+  "racks": [
+    {
+      "id": "b1",
+      "kind": "presence",
+      "boot": "s1",
+      "frame": "P7",
+      "slot": "cap",
+      "at": 14
+    },
+    {
+      "id": "b2",
+      "kind": "identified",
+      "boot": "s2",
+      "frame": "P7",
+      "slot": "cap",
+      "part": "Q2",
+      "at": 18
+    },
+    {
+      "id": "b3",
+      "kind": "identified",
+      "boot": "s1",
+      "frame": "P7",
+      "slot": "cap",
+      "part": "Q1",
+      "at": 8
+    }
+  ],
+  "work": [
+    {
+      "id": "w1",
+      "kind": "taken",
+      "frame": "P8",
+      "part": "Q2",
+      "to": "bench"
+    },
+    {
+      "id": "w2",
+      "kind": "installed",
+      "frame": "P7",
+      "part": "Q2",
+      "slot": "cap"
+    },
+    {
+      "id": "w3",
+      "kind": "returned",
+      "part": "Q1",
+      "from": "yard-c"
+    }
+  ],
+  "fees": [
+    {
+      "id": "p1",
+      "kind": "frozen",
+      "frame": "P7",
+      "customer": "C",
+      "contractScope": [
+        "P7",
+        "Q1"
+      ],
+      "amount": 200
+    },
+    {
+      "id": "p2",
+      "kind": "asked",
+      "frame": "P7",
+      "customer": "D",
+      "contractScope": [
+        "P7"
+      ],
+      "amount": 100
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx1",
+      "kind": "back",
+      "frame": "P7",
+      "customer": "C",
+      "observed": [
+        "P7"
+      ],
+      "at": 12
+    },
+    {
+      "id": "tx2",
+      "kind": "loan",
+      "frame": "P7",
+      "customer": "D",
+      "observed": [
+        "P7",
+        "Q2"
+      ],
+      "at": 21
+    },
+    {
+      "id": "tx3",
+      "kind": "back",
+      "part": "Q1",
+      "customer": "C",
+      "observed": [
+        "Q1"
+      ],
+      "at": 26
+    }
+  ]
+}
