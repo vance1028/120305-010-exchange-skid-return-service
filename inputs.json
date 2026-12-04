@@ -175,6 +175,10 @@
       "canUse": [
         "P7",
         "P9"
+      ],
+      "canWaitUntil": 24,
+      "acceptedAlternates": [
+        "P9"
       ]
     },
     {
@@ -188,7 +192,9 @@
       "accepted": true,
       "canUse": [
         "P7"
-      ]
+      ],
+      "physicalArrival": 23,
+      "acceptsDelayOffer": true
     }
   ],
   "station": {
@@ -198,6 +204,167 @@
         28
       ]
     ],
-    "preparesSingleVisit": true
-  }
+    "preparesSingleVisit": true,
+    "detachingDuration": 8,
+    "inspectionWhenAssembled": 4,
+    "alternateBenchStart": 29
+  },
+  "wholeFrameInspection": [
+    {
+      "id": "f-safe",
+      "frame": "P7",
+      "part": "Q2",
+      "profile": "outdoor",
+      "validUntil": 29,
+      "at": 19
+    },
+    {
+      "id": "p9-base",
+      "frame": "P9",
+      "part": null,
+      "profile": "frame",
+      "validUntil": 30,
+      "at": 20
+    }
+  ],
+  "decisionPrefix": [
+    {
+      "kind": "actual-receipt",
+      "customer": "C",
+      "frame": "P7",
+      "parts": [],
+      "at": 12
+    },
+    {
+      "kind": "actually-mounted",
+      "frame": "P7",
+      "part": "Q2",
+      "at": 18
+    },
+    {
+      "kind": "actual-check",
+      "frame": "P9",
+      "profile": "frame",
+      "at": 20
+    },
+    {
+      "kind": "maintenance-reservation",
+      "owner": "bay",
+      "part": "Q2",
+      "span": [
+        20,
+        28
+      ],
+      "mayRescheduleUntil": 29,
+      "at": 20
+    },
+    {
+      "kind": "loan-request",
+      "visit": "v1",
+      "at": 20
+    },
+    {
+      "kind": "loan-request",
+      "visit": "v2",
+      "at": 20
+    }
+  ],
+  "replays": [
+    {
+      "case": "reuse-complete-now",
+      "after": [
+        {
+          "kind": "agreed-reschedule",
+          "owner": "bay",
+          "newStart": 29,
+          "at": 21
+        },
+        {
+          "kind": "loan-accepted",
+          "visit": "v1",
+          "frame": "P9",
+          "at": 21
+        },
+        {
+          "kind": "picked-up",
+          "visit": "v1",
+          "frame": "P9",
+          "at": 22
+        },
+        {
+          "kind": "picked-up",
+          "visit": "v2",
+          "frame": "P7",
+          "parts": [
+            "Q2"
+          ],
+          "at": 23
+        },
+        {
+          "kind": "after-inspection-asked",
+          "part": "Q2",
+          "at": 25
+        },
+        {
+          "kind": "returned",
+          "customer": "C",
+          "part": "Q1",
+          "at": 26
+        },
+        {
+          "kind": "fee-settlement-claimed",
+          "customer": "C",
+          "receipt": "C-original",
+          "at": 27
+        }
+      ]
+    },
+    {
+      "case": "inspect-part-as-agreed",
+      "after": [
+        {
+          "kind": "work-bench-start",
+          "part": "Q2",
+          "at": 20
+        },
+        {
+          "kind": "picked-up",
+          "visit": "v1",
+          "frame": "P9",
+          "at": 22
+        },
+        {
+          "kind": "delay-accepted",
+          "visit": "v2",
+          "newWindow": [
+            30,
+            40
+          ],
+          "at": 23
+        },
+        {
+          "kind": "returned",
+          "customer": "C",
+          "part": "Q1",
+          "at": 26
+        },
+        {
+          "kind": "fee-settlement-claimed",
+          "customer": "C",
+          "receipt": "C-original",
+          "at": 27
+        },
+        {
+          "kind": "after-inspection-received",
+          "part": "Q2",
+          "at": 28
+        },
+        {
+          "kind": "after-inspection-asked",
+          "part": "Q2",
+          "at": 28
+        }
+      ]
+    }
+  ]
 }
