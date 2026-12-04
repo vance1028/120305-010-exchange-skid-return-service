@@ -16,3 +16,7 @@ transactions 中同一个部件的实际交付、返修和另一次安装从真�
 本地通讯使用 TCP 和逐行 UTF-8 JSON。按流名读取的请求包含 op=read、stream、cursor、size。游标是从 0 开始的数组位置，页长取 1 至 100。替身回复 kind=page、stream、next、end、records。一页读取未推进其他连接，游标不是业务时间。
 
 送入替身的指令包含 op=submit、id 和 data。终端把收到的内容写到自己的标准输出，并回 kind=receipt 及原 id。收讫仅表示消息抵达终端，业务行为及设备结果由对应来件证明。
+
+## 补办业务资料
+
+visits 是客户已经确认的交付配置和最迟领取时点，canUse 给确实可相容的架体。fit-test 是某种配置在当前架上实证可用，拆卸请求只代表排班，removed 才表示部件实物离架。detachingWindows 内一次只处理一份架体，处理未结束时仍按原装实物核查。上一客户受保护的押金凭据以 previousReceipt 查原本结算范围；partialReleaseAllowed 允许查验实际归还的独立部分，不表示其他部件已归还。历史交付 tx2 用来核对实领发生后的处理。调配时可选 tx2 尚未发生的时间，分别用新交接来件实办。

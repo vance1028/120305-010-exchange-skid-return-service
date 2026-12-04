@@ -12,6 +12,12 @@
       "slots": [
         "cap"
       ]
+    },
+    {
+      "id": "P9",
+      "slots": [
+        "cap"
+      ]
     }
   ],
   "racks": [
@@ -62,6 +68,40 @@
       "kind": "returned",
       "part": "Q1",
       "from": "yard-c"
+    },
+    {
+      "id": "w4",
+      "kind": "fit-test",
+      "frame": "P7",
+      "part": "Q2",
+      "slot": "cap",
+      "profiles": [
+        "outdoor"
+      ],
+      "at": 19
+    },
+    {
+      "id": "w5",
+      "kind": "available",
+      "frame": "P9",
+      "part": null,
+      "at": 19
+    },
+    {
+      "id": "w6",
+      "kind": "removal-request",
+      "frame": "P7",
+      "part": "Q2",
+      "slot": "cap",
+      "at": 20
+    },
+    {
+      "id": "w7",
+      "kind": "removed",
+      "frame": "P7",
+      "part": "Q2",
+      "slot": "cap",
+      "at": 27
     }
   ],
   "fees": [
@@ -74,7 +114,9 @@
         "P7",
         "Q1"
       ],
-      "amount": 200
+      "amount": 200,
+      "partialReleaseAllowed": true,
+      "previousReceipt": "C-original"
     },
     {
       "id": "p2",
@@ -84,7 +126,8 @@
       "contractScope": [
         "P7"
       ],
-      "amount": 100
+      "amount": 100,
+      "reservation": "v1"
     }
   ],
   "transactions": [
@@ -119,5 +162,42 @@
       ],
       "at": 26
     }
-  ]
+  ],
+  "visits": [
+    {
+      "id": "v1",
+      "customer": "D",
+      "needs": [
+        "frame"
+      ],
+      "latestAt": 24,
+      "accepted": true,
+      "canUse": [
+        "P7",
+        "P9"
+      ]
+    },
+    {
+      "id": "v2",
+      "customer": "E",
+      "needs": [
+        "frame",
+        "outdoor"
+      ],
+      "latestAt": 28,
+      "accepted": true,
+      "canUse": [
+        "P7"
+      ]
+    }
+  ],
+  "station": {
+    "detachingWindows": [
+      [
+        20,
+        28
+      ]
+    ],
+    "preparesSingleVisit": true
+  }
 }
