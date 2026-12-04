@@ -7,6 +7,10 @@
     "node": ">=24 <25"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "scenario": "node tools/run-scenario.mjs inputs.json",
+    "scenario:tcp": "node tools/run-scenario.mjs inputs.json --tcp",
+    "scenario:json": "node tools/run-scenario.mjs inputs.json --json",
+    "serve": "node tools/serve.mjs inputs.json"
   }
 }

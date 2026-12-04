@@ -1,0 +1,67 @@
+{
+  "pressFoot": [
+    {
+      "id": "pf1",
+      "at": 18,
+      "boot": "pf-main",
+      "frame": "P7",
+      "slot": "cap",
+      "seated": true,
+      "pressure": 12.4,
+      "note": "Q2 补装后压脚压紧到位（机械就位，不证明身份）"
+    },
+    {
+      "id": "pf2",
+      "at": 19,
+      "boot": "pf-main",
+      "frame": "P7",
+      "slot": "cap",
+      "seated": true,
+      "pressure": 12.1,
+      "note": "outdoor 实证试配时压脚保持压紧"
+    },
+    {
+      "id": "pf3",
+      "at": 27,
+      "boot": "pf-main",
+      "frame": "P7",
+      "slot": "cap",
+      "seated": false,
+      "pressure": 0,
+      "note": "分支二 Q2 实物离架，压脚释放"
+    },
+    {
+      "id": "pf4",
+      "at": 30,
+      "boot": "pf-main",
+      "frame": "P7",
+      "slot": "cap",
+      "seated": true,
+      "pressure": 12.6,
+      "note": "分支二检后复装 Q2，压脚再次压紧"
+    }
+  ],
+  "lateReports": [
+    {
+      "id": "lr1",
+      "kind": "identified",
+      "boot": "s1",
+      "frame": "P7",
+      "slot": "cap",
+      "part": "Q2",
+      "at": 20,
+      "arrivesAfter": 28,
+      "note": "旧工站断线补传：拆检窗口内 Q2 尚在架时的旧读头扫描，抵达时 Q2 已拆走"
+    },
+    {
+      "id": "lr2",
+      "kind": "presence",
+      "boot": "s1",
+      "frame": "P7",
+      "slot": "cap",
+      "at": 26,
+      "arrivesAfter": 29,
+      "note": "旧读头同一槽绕回的有物信号，未区分身份"
+    }
+  ]
+}
